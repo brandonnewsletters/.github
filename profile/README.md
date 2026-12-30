@@ -1,12 +1,8 @@
 ## Hi there 👋
 
-<!--
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+<p align="center">
+  <a href="https://github.com/sponsors/brandonhimpfen"><img src="https://srv-cdn.himpfen.io/badges/github/github-flat.svg" alt="GitHub Sponsor"></a>
+  <a href="https://buymeacoffee.com/brandonhimpfen"><img src="https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg" alt="Buy Me a Coffee"></a>
+  <a href="https://ko-fi.com/brandonhimpfen"><img src="https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg" alt="Ko-Fi"></a>
+  <a href="https://paypal.me/brandonhimpfen"><img src="https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg" alt="PayPal"></a>
+</p>
